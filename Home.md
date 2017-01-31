@@ -11,13 +11,21 @@ If a command does not specify who can use it, then it's available for everybody.
 
 From top to bottom : 
 1. Citillara : lead dev
+
 2. Developper : bot devs
+
 3. Admin : Twitch admins
+
 4. Broadcaster : current channel broadcaster
+
 5. Global moderator : Twitch global moderators
+
 6. Staff : Twitch staff
+
 7. Moderator : current channel moderators
+
 8. Subscriber : current channel subscribers
+
 9. All others
 
 ## <a name="technical"></a>Technical commands
