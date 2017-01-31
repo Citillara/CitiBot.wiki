@@ -1,3 +1,8 @@
+# Table of contents
+
+1. [link](#head1234)
+2. [Generic commands](#generic)
+
 # Commands
 
 ## General remarks
@@ -30,7 +35,7 @@ From top to bottom :
 
 
 
-## Generic commands
+## <a name="generic"></a>Generic commands 
 ### Anybody
 * `!roll <number>` Bot will roll a positive integer between 1 and <number>. Aliases : `d2`, `d4`, `d6`, `d8`, `d10`, `d12`, `d20`, `d100`
 * `!timediff` Computes the time difference between 2 times. Example : `!timediff 1:30:50 0:55:12`
