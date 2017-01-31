@@ -11,7 +11,7 @@ If a command does not specify who can use it, then it's available for everybody.
 
 From top to bottom :  
 1. Citillara : lead dev  
-2. Developper : bot devs  
+2. Developer : bot devs  
 3. Admin : Twitch admins  
 4. Broadcaster : current channel broadcaster  
 5. Global moderator : Twitch global moderators  
@@ -28,7 +28,7 @@ From top to bottom :
 ### Broadcaster
 * `!part <channel>` Makes the bot leave immediately a channel.  
 
-### Developpers
+### Developers
 * `!join <channel>` Makes the bot join immediately a channel.  
 
 ## <a name="generic"></a>Generic commands 
@@ -46,7 +46,7 @@ Aliases : `d2`, `d4`, `d6`, `d8`, `d10`, `d12`, `d20`, `d100`
 
 ## <a name="cookie"></a>Cookie commands 
 
-Note about the cooldowns : cooldowns are always personnal to the user on the channel where the command has been issued. Developpers and above ignores the cooldowns.
+Note about the cooldowns : cooldowns are always personnal to the user on the channel where the command has been issued. Developers and above ignores the cooldowns.
 
 ### Anybody
 * `!cookie`   
@@ -100,6 +100,6 @@ Sets the cooldown for the usage of the `!yoshi` command
 * `!cookiedelay <seconds>`  
 Sets the cooldown for the usage of the `!cookie` command   
 
-### Developper
+### Developer
 * `!dbcookiecount`   
 Displays the total amount of cookie flavours in the database  
