@@ -10,15 +10,15 @@ Replace "BotUsername" with the username you used for getting the OAuth token
 Replace "oauth:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" with the OAuth token you got
 Replace "#initialchannel" with the channel you want the bot to join at startup. Channels on twitch are usernames with '#' at the beginning
 
-`INSERT INTO t_bots (Id, Name, Password, Enabled) VALUES
-(1, 'BotUsername', 'oauth:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 1);
+`INSERT INTO t_bots (Id, Name, Password, Enabled) VALUES`
+`(1, 'BotUsername', 'oauth:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 1);`
 
-INSERT INTO t_bots_channels (Id, Channel, Greetings, BotId, AutoJoin) VALUES
-(1, '#initialchannel', 0, 1, 1);
+`INSERT INTO t_bots_channels (Id, Channel, Greetings, BotId, AutoJoin) VALUES`
+`(1, '#initialchannel', 0, 1, 1);`
 
-INSERT INTO t_bots_plugins (Id, PluginName, BotId) VALUES
-(1, 'CookieGiver', 1),
-(2, 'GenericCommands', 1);`
+`INSERT INTO t_bots_plugins (Id, PluginName, BotId) VALUES`
+`(1, 'CookieGiver', 1),`
+`(2, 'GenericCommands', 1);`
 
 # II. Bot
 
