@@ -33,7 +33,7 @@ From top to bottom :
 
 ## <a name="generic"></a>Generic commands 
 ### Anybody
-* `!roll <number>` Bot will roll a positive integer between 1 and <number>.  
+* `!roll <number>` Bot will roll a positive integer between 1 and `<number>`.  
 Aliases : `d2`, `d4`, `d6`, `d8`, `d10`, `d12`, `d20`, `d100`  
 * `!timediff` Computes the time difference between 2 times. Example : `!timediff 1:30:50 0:55:12` 
 
@@ -51,7 +51,7 @@ Note about the cooldowns : cooldowns are always personnal to the user on the cha
 ### Anybody
 * `!cookie`   
 Gives to the caller a random number of cookies of a random flavour (except if flavour is forced through an alias). Custom channel flavours have higher chance of appearing.  
-This command is subject to a personnal cooldown set by the !cookiedelay command (default : 5 mins)  
+This command is subject to a personnal cooldown set by the !cookiedelay command (default : 1 min)  
 Note : the cookie amount RNG is not linear  
 Aliases : `!cookie`, `!welcomecookie`, `!lovecookie`, `!wrcookie`, `!crashcookie`  
 
